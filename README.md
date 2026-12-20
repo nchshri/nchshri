@@ -1,4 +1,4 @@
-## hi, i'm shriya! 🐟
+## hi, i'm shriya!
 
 I'm a computer science student at Purdue (software engineering track, May 2028) who builds full-stack and AI-powered apps.
 
